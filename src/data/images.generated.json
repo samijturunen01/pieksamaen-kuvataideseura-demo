@@ -55,16 +55,6 @@
     ],
     "fallback": 800
   },
-  "veturitori-parvi": {
-    "width": 1200,
-    "height": 900,
-    "widths": [
-      480,
-      800,
-      1200
-    ],
-    "fallback": 800
-  },
   "veturitori-seinat": {
     "width": 1200,
     "height": 900,
@@ -209,28 +199,6 @@
     ],
     "fallback": 960
   },
-  "taideretki": {
-    "width": 1600,
-    "height": 900,
-    "widths": [
-      480,
-      800,
-      1200,
-      1600
-    ],
-    "fallback": 800
-  },
-  "taideretki-2": {
-    "width": 1600,
-    "height": 900,
-    "widths": [
-      480,
-      800,
-      1200,
-      1600
-    ],
-    "fallback": 800
-  },
   "triennaali": {
     "width": 1000,
     "height": 666,
@@ -240,27 +208,6 @@
       1000
     ],
     "fallback": 800
-  },
-  "historiikki-1996": {
-    "width": 1226,
-    "height": 1283,
-    "widths": [
-      400,
-      640,
-      960,
-      1226
-    ],
-    "fallback": 960
-  },
-  "tekstuuri-sivellin": {
-    "width": 1920,
-    "height": 797,
-    "widths": [
-      640,
-      1280,
-      1920
-    ],
-    "fallback": 1280
   },
   "tekstuuri-2": {
     "width": 1920,

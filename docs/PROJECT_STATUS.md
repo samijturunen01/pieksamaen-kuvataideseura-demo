@@ -5,71 +5,77 @@ continue from this file alone._
 
 | | |
 |---|---|
-| Target company | Pieksämäen Kuvataideseura ry |
-| Original website | _(URL or "none")_ |
+| Target company | Pieksämäen Kuvataideseura ry (Y-tunnus 0932658-4) |
+| Original website | https://www.pieksamaenkuvataideseura.fi/ (WordPress) |
 | Package | apollo |
 | Languages | fi |
 | Mode | demo |
-| Repository | `pieksamaen-kuvataideseura-demo` (not created yet) |
-| Live demo | _(not deployed)_ |
-| Starter | Hades Design Technical Starter v2.3.1, initialised 2026-12-04 |
+| Repository | https://github.com/samijturunen01/pieksamaen-kuvataideseura-demo |
+| Live demo | https://samijturunen01.github.io/pieksamaen-kuvataideseura-demo/ |
+| Starter | Hades Design Technical Starter v2.3.1 (`package.json → hadesStarter`), initialised 2026-12-04 |
 
 ## Project-specific requirements and user instructions
 
--
+- User prompt: "Read `C:\VERKKOSIVUT\Prompt.md` and follow its instructions. Target website Pieksämäen Kuvataideseura ry. Build the Apollo package." (2026-12-04)
+- Speculative demo, footer-only "Konseptidemo", noindex, mock form.
 
 ## Conversion strategy
 
-_(summary – details in docs/CONVERSION_STRATEGY.md)_
+Primary goal: membership (supporting 26 € / artist 35 € / company 100 €). Secondary: exhibition-slot inquiries (Abeli, library, Veturitori), studio and course inquiries, exhibition visits. Details: docs/CONVERSION_STRATEGY.md.
 
 ## Brand kit
 
-_(Master Prompt §4 – fill in before designing)_
-
-- Logo colours (hex, measured from which file):
-- Colour tokens and the logo colour or brand-in-the-wild source of each:
-- Fonts and the wordmark trait each echoes (not a pairing used in an earlier demo):
-- Motif and the part of the logo it comes from:
-- Brand in the wild (vehicles, signage, workwear, premises):
-- Voice (formality, "me" or company name, sinä/te, existing slogans):
+- **Logo colours** (measured as cluster averages from `source-assets/original/brand/pks-60-vuotta-original.jpg`, cross-checked with `pks-logo-rgb-original.jpg`): apricot **#F6A957**, coral **#EF7E3A**, ember **#EC6502**, flame **#EF7B00** (the "I" and the umlaut dots); lockup grey **#555553** ("60 VUOTTA").
+- **Tokens** (`src/styles/index.css`): apricot/coral/ember/flame = the logo colours; graphite #555553 = lockup grey (secondary text); rust #A64300 = ember darkened for text (5.8:1 on paper, derived); paper #FFF8F1, wash #FCEBDA, line #EBD3BE, ink #2A1A10 = neutrals tinted toward the logo oranges; night #1F140D / night-2 #2B1C12 = dark sections, from the brand-in-the-wild art-school posts (orange brush swirls on near-black); dim #D9C6B6 = text on night. The logo is designed for white → light base.
+- **Fonts:** *Outfit Variable* (display, nav, buttons) echoes the wordmark's geometric, monoline, all-caps construction (round S, straight-sided letters); *Bitter Variable* (body, big numerals) echoes the bracketed slab of the "60 VUOTTA" lockup. Pairing not used in any earlier Hades Design project (checked all `C:\VERKKOSIVUT\*\package.json`; the sister art-society demo Arttiimi uses Bodoni Moda + Jost).
+- **Motifs from the logo:** (1) the colour bar – the four oranges side by side (print control strip), section dividers and footer; (2) the banded stem of the E (alternating light/deep blocks) – `.stem` markers; (3) the apex triangle of the crossbar-less Λ – list markers (`.apex-list`), timeline markers; (4) the translucent tonal blocks – photo-frame corners (`.frame`), active nav underline; (5) the whole Ä glyph (traced layers) – hero moment, 404, favicon, closing CTA.
+- **Logo files:** `public/logo.svg` (traced per colour layer from the 2560 px original, RDP-simplified, 58 kB, compared 1:1), `src/data/glyph.ts` (first Ä, layered), `public/favicon.svg` (Ä), `public/og.jpg` (official 60-year lockup). Theme colour `<meta name="theme-color" content="#EC6502">` in index.html (ember).
+- **Brand in the wild:** Facebook graphics use the orange wordmark on white, orange watercolour washes (the association's own textures IMG_2033–2057, used here for the "60" numeral and the closing band), orange brush swirls on near-black for the art school, a high-contrast serif in jubilee posts; the new identity (2025) is by Henna Tarkiainen.
+- **Voice:** warm, inviting, community-first; "me" / "seura"; addresses the reader with *sinä* ("Tule mukaan!", "Haluatko…"); many "Tervetuloa!"; existing slogan **"Taide yhdistää. Taide inspiroi. Taide kuuluu kaikille."** and jubilee theme **YHDESSÄ** – both used on the site.
 
 ## Creative direction
 
--
+**"Vedos – neljä oranssia kohdalleen"** (a print proof: four oranges in register). The logo's letters are built of translucent tonal blocks; the site treats them as layers of a colour print – a nod to the association's printing press and printmaking courses. Signature hero moment **"Kohdistus"**: the Ä's layers start out of register and slide into place (≈1.25 s, CSS only, `html.intro`), H1/CTA/nav untouched. Light paper base, generous editorial type, night sections for the jubilee and booking blocks.
 
 ## Current phase
 
-Phase 1 – Research
+Phase 13–14 – deployment and handover.
 
 ## Completed
 
-- Project initialised from the starter (test interface in `src/examples` still present – delete it when the real design is in place).
+- Research: website (all pages/posts/media via REST API), Facebook (posts + 83 photos), Google Maps listing, PRH, Poleeni, Visit Pieksämäki.
+- Pages: Etusivu, Näyttelyt, Taiteilijoille (+ Galleria Veturitori, Galleria Abeli, Kuukauden taiteilija, Työhuone), Kurssit, Jäsenyys, Seura, Yhteystiedot, Tietosuojaseloste, 404.
+- Features: "Nyt esillä" (date-aware), programme tabs, open-slot list, comparison table, membership cards, copyable payment details, FAQ (FAQPage JSON-LD), preselectable inquiry form (topic/membership/venue/period), click-to-load venue map, parallax drift, scroll reveals.
+- Docs: CONTENT_SOURCES, ASSET_PROVENANCE, IMAGE_REPLACEMENT_LIST, CONVERSION_STRATEGY, CONVERSION_MEASUREMENT, REDESIGN_IMPROVEMENTS (+ PDF, visually inspected).
+- Tests: `npm run validate` green (139 browser tests incl. 16 site-specific in `tests/site/`).
 
 ## Remaining
 
--
+- Production only after customer approval (see "Production readiness" in the handover).
 
 ## Design decisions
 
--
+- Hero photo: eco-print course group (community + colour) rather than an empty gallery.
+- No Google reviews (single 1-star rating) – member quotes from the history blog instead, verbatim with links.
+- History blog, rules and the 40-year PDF stay on the association's current site (linked), not migrated.
+- Studio address shown (Kuusitie 41, course venue); postal address Saarantie 10 shown as text only, never on the map.
 
 ## Known issues
 
--
+- Programme data is static (checked 4.12.2026) – "Nyt esillä" follows the date in the browser but needs manual updates when the association publishes new programmes.
 
 ## Asset permissions
 
--
+All photos and logos are the association's own (website / own Facebook page) – covered by the master prompt's authorisation. See docs/ASSET_PROVENANCE.md.
 
 ## Testing status
 
--
+`npm run validate`: lint, typecheck, 134 unit tests, build, check-dist (0 errors, 0 warnings), check:secrets, 139 Playwright tests (desktop, mobile, production-preview) – all passing (2026-12-04).
 
 ## Deployment status
 
-Not deployed. Deployment requires the repository variable `DEPLOY_ENABLED=true` and passes `npm run verify:deploy` (docs/DEPLOYMENT.md).
-
+See table at the top; deployed via `deploy.yml` (DEPLOY_ENABLED=true on this repository only).
 
 ## Next recommended action
 
-Research the company (Master Prompt §2).
+Present the demo and the PDF report to the association; collect the confirmations listed in docs/CONTENT_SOURCES.md.

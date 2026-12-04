@@ -21,7 +21,6 @@ export default {
     // Exhibition venues
     'veturitori-nayttely': { file: `${F}/veturitori-nayttely-tiiliseina.jpg`, widths: [480, 800, 1200, 1600] },
     'veturitori-halli': { file: `${W}/veturitori-halli.jpg`, widths: [480, 800, 1200, 1600] },
-    'veturitori-parvi': { file: `${W}/veturitori-parvi.jpg`, widths: [480, 800, 1200] },
     'veturitori-seinat': { file: `${W}/veturitori-parvi-seinat.jpg`, widths: [480, 800, 1200] },
     'veturitori-portaat': { file: `${F}/veturitori-portaat.jpg`, widths: [400, 640, 960] },
     'veturitori-ilta': { file: `${F}/veturitori-ilta.jpg`, widths: [400, 640, 960] },
@@ -37,16 +36,12 @@ export default {
     'iso-pappila-konsertti': { file: `${W}/iso-pappila-kesanayttely-konsertti-2026.jpg`, widths: [480, 800, 1200] },
     'schjerfbeck-paiva': { file: `${W}/iso-pappila-schjerfbeck-paiva-2026.jpg`, widths: [480, 800, 1200] },
 
-    // Courses, art school, trips, history
+    // Courses and the art school
     'kuvataidekoulu-grafiikka': { file: `${F}/kuvataidekoulu-grafiikka.jpg`, widths: [400, 640, 960, 1440] },
     'kuvataidekoulu-maalaus': { file: `${F}/kuvataidekoulu-maalaus.jpg`, widths: [400, 640, 960, 1440] },
-    'taideretki': { file: `${W}/taideretki-ryhma.jpg`, widths: [480, 800, 1200, 1600] },
-    'taideretki-2': { file: `${W}/taideretki-ryhma-2.jpg`, widths: [480, 800, 1200, 1600] },
     triennaali: { file: `${W}/triennaali-2023-ryhmakuva.jpg`, widths: [480, 800, 1000] },
-    'historiikki-1996': { file: `${W}/historiikki-30v-1996.png`, widths: [400, 640, 960, 1226] },
 
     // Brand textures made by the association for its anniversary pages
-    'tekstuuri-sivellin': { file: `${B}/oranssi-sivellin-1.jpg`, widths: [640, 1280, 1920] },
     'tekstuuri-2': { file: `${B}/oranssi-tekstuuri-2.jpg`, widths: [640, 1280, 1920] },
   },
 }
