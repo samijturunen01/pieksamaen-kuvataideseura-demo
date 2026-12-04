@@ -1,1 +1,275 @@
-{}
+{
+  "hero": {
+    "width": 1600,
+    "height": 969,
+    "widths": [
+      480,
+      720,
+      960,
+      1280,
+      1600
+    ],
+    "fallback": 960
+  },
+  "ekoprintti-kankaat": {
+    "width": 1600,
+    "height": 901,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "fallback": 800
+  },
+  "ekoprintti-tarkastelu": {
+    "width": 1600,
+    "height": 901,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "fallback": 800
+  },
+  "veturitori-nayttely": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "fallback": 800
+  },
+  "veturitori-halli": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "fallback": 800
+  },
+  "veturitori-parvi": {
+    "width": 1200,
+    "height": 900,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "veturitori-seinat": {
+    "width": 1200,
+    "height": 900,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "veturitori-portaat": {
+    "width": 960,
+    "height": 1234,
+    "widths": [
+      400,
+      640,
+      960
+    ],
+    "fallback": 960
+  },
+  "veturitori-ilta": {
+    "width": 960,
+    "height": 960,
+    "widths": [
+      400,
+      640,
+      960
+    ],
+    "fallback": 960
+  },
+  "abeli": {
+    "width": 1536,
+    "height": 710,
+    "widths": [
+      480,
+      800,
+      1200,
+      1536
+    ],
+    "fallback": 800
+  },
+  "kirjasto": {
+    "width": 1600,
+    "height": 901,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "fallback": 800
+  },
+  "kirjasto-2": {
+    "width": 960,
+    "height": 960,
+    "widths": [
+      400,
+      640,
+      960
+    ],
+    "fallback": 960
+  },
+  "poleeni": {
+    "width": 1000,
+    "height": 750,
+    "widths": [
+      480,
+      800,
+      1000
+    ],
+    "fallback": 800
+  },
+  "poleeni-veistokset": {
+    "width": 1000,
+    "height": 750,
+    "widths": [
+      480,
+      800,
+      1000
+    ],
+    "fallback": 800
+  },
+  "poleeni-2": {
+    "width": 1000,
+    "height": 750,
+    "widths": [
+      480,
+      800,
+      1000
+    ],
+    "fallback": 800
+  },
+  "iso-pappila": {
+    "width": 1200,
+    "height": 1117,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "iso-pappila-konsertti": {
+    "width": 1200,
+    "height": 900,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "schjerfbeck-paiva": {
+    "width": 1200,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "kuvataidekoulu-grafiikka": {
+    "width": 1440,
+    "height": 1919,
+    "widths": [
+      400,
+      640,
+      960,
+      1440
+    ],
+    "fallback": 960
+  },
+  "kuvataidekoulu-maalaus": {
+    "width": 1440,
+    "height": 1440,
+    "widths": [
+      400,
+      640,
+      960,
+      1440
+    ],
+    "fallback": 960
+  },
+  "taideretki": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "fallback": 800
+  },
+  "taideretki-2": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "fallback": 800
+  },
+  "triennaali": {
+    "width": 1000,
+    "height": 666,
+    "widths": [
+      480,
+      800,
+      1000
+    ],
+    "fallback": 800
+  },
+  "historiikki-1996": {
+    "width": 1226,
+    "height": 1283,
+    "widths": [
+      400,
+      640,
+      960,
+      1226
+    ],
+    "fallback": 960
+  },
+  "tekstuuri-sivellin": {
+    "width": 1920,
+    "height": 797,
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "fallback": 1280
+  },
+  "tekstuuri-2": {
+    "width": 1920,
+    "height": 803,
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "fallback": 1280
+  }
+}

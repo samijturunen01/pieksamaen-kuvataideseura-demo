@@ -1,6 +1,8 @@
 import { startTransition, StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router'
+import '@fontsource-variable/outfit'
+import '@fontsource-variable/bitter'
 import { App } from './app/App'
 import './styles/index.css'
 

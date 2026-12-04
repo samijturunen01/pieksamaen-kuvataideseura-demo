@@ -1,35 +1,56 @@
 /**
- * Site-specific settings for the contact form backend (Code.js).
+ * Site-specific settings for the contact form backend (Code.js) – Pieksämäen Kuvataideseura ry.
  * Nothing secret here: TURNSTILE_SECRET and TO_EMAIL live only in the Apps Script project's
- * Script properties.
- *
- * STARTER DEFAULT: mirrors the Hermes simple contact form (src/core/forms/presets.ts →
- * contactForm). The unit test apps-script/site-sync.test.ts fails if these fields drift from
- * the frontend form registered under `formId` in src/forms.ts.
+ * Script properties. apps-script/site-sync.test.ts fails if these fields drift from the
+ * frontend form registered under `formId` in src/forms.ts.
  */
 var SITE = {
   /** Frontend form this backend serves (src/forms.ts). */
-  formId: 'contact',
-  name: 'Asiakkaan verkkosivut',
-  senderName: 'Verkkosivujen yhteydenottolomake',
-  subjectPrefix: 'Uusi yhteydenotto verkkosivuilta',
+  formId: 'yhteydenotto',
+  name: 'Pieksämäen Kuvataideseura ry',
+  senderName: 'Kuvataideseuran verkkosivut',
+  subjectPrefix: 'Uusi yhteydenotto kuvataideseuran sivuilta',
   /** Turnstile action. Must match site.config.ts → forms.captchaAction. */
   captchaAction: 'contact',
   /**
    * Hostnames a Turnstile token may come from (subdomains included). Keep the list identical to
-   * the Turnstile widget's domains (`npm run turnstile -- show`): the customer's production
-   * domain and, while testing, the GitHub Pages host. An empty list would accept any hostname:
-   * never deploy that.
+   * the Turnstile widget's domains (`npm run turnstile -- show`). Set the production domain
+   * before going live; an empty list would accept any hostname.
    */
   allowedHostnames: ['localhost'],
-  /** Accent colour of the long-text blocks in the notification email. */
-  accentColor: '#888888',
-  /**
-   * Form fields in email order – the same keys and limits as the frontend form.
-   * type: 'email' | 'phone' | 'long' (multi-line) | omitted (one line)
-   * options: { value: 'Label', ... } limits the value to a fixed list.
-   */
+  /** Accent colour of the long-text blocks in the notification email (logo orange). */
+  accentColor: '#EC6502',
   fields: [
+    {
+      key: 'topic',
+      label: 'Aihe',
+      required: true,
+      max: 200,
+      options: {
+        jasenyys: 'Jäsenyys',
+        nayttelytila: 'Näyttelyvuoron varaus',
+        tyohuone: 'Työpiste työhuoneelta',
+        kurssit: 'Kurssit ja tapahtumat',
+        muu: 'Muu asia',
+      },
+    },
+    {
+      key: 'membership',
+      label: 'Jäsenlaji',
+      max: 200,
+      options: {
+        taiteilijajasen: 'Taiteilijajäsen (35 € / vuosi)',
+        kannattajajasen: 'Kannattajajäsen (26 € / vuosi)',
+        yritys: 'Yritys kannattajajäsenenä tai mesenaattina (100 € / vuosi)',
+      },
+    },
+    {
+      key: 'venue',
+      label: 'Näyttelypaikka',
+      max: 200,
+      options: { abeli: 'Galleria Abeli', kirjasto: 'Kuukauden taiteilija, pääkirjasto', veturitori: 'Galleria Veturitori' },
+    },
+    { key: 'period', label: 'Toivottu ajankohta', max: 120 },
     { key: 'name', label: 'Nimi', required: true, min: 2, max: 80 },
     { key: 'email', label: 'Sähköposti', required: true, max: 120, type: 'email' },
     { key: 'phone', label: 'Puhelinnumero', max: 30, type: 'phone' },

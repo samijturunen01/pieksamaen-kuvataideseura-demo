@@ -1,24 +1,52 @@
 /**
  * Image pipeline configuration (npm run images → scripts/process-images.mjs).
  *
- * List every photo the site uses. Each entry produces responsive WebP files
- * (public/images/<name>-<width>.webp), one JPEG fallback and an entry in
- * src/data/images.generated.json (intrinsic size for width/height → no layout shift).
- * Render them with <ResponsiveImage name="…" alt="…" sizes="…" /> (src/core/media).
- *
- * Follow the Master Prompt image policy: authentic company photos first, licensed stock as a
- * documented fallback (docs/ASSET_PROVENANCE.md, docs/IMAGE_REPLACEMENT_LIST.md), never AI photos.
- *
- * Example:
- *   images: {
- *     hero: { file: 'source-assets/original/hero.jpg', widths: [480, 720, 960, 1280, 1600] },
- *     team: { file: 'source-assets/original/team.jpg', widths: [480, 800, 1200], crop: [0, 0, 1600, 1000] },
- *   }
+ * Every photo is the association's own: from pieksamaenkuvataideseura.fi or the association's
+ * own Facebook page (docs/ASSET_PROVENANCE.md). No stock photos, no AI images.
  */
+const W = 'source-assets/original/website'
+const F = 'source-assets/original/facebook'
+const B = 'source-assets/original/brand'
+
 export default {
   outDir: 'public/images',
   manifest: 'src/data/images.generated.json',
-  /** WebP quality: authentic low-resolution photos often deserve a higher value (85+). */
   quality: 80,
-  images: {},
+  images: {
+    // Hero – eco-print course at Iso-Pappila, August 2026
+    hero: { file: `${W}/ekoprintti-kurssi-ryhma-2026.jpg`, widths: [480, 720, 960, 1280, 1600], crop: [180, 0, 2380, 1441] },
+    'ekoprintti-kankaat': { file: `${W}/ekoprintti-kurssi-kankaat-2026.jpg`, widths: [480, 800, 1200, 1600] },
+    'ekoprintti-tarkastelu': { file: `${W}/ekoprintti-kurssi-tarkastelu-2026.jpg`, widths: [480, 800, 1200, 1600] },
+
+    // Exhibition venues
+    'veturitori-nayttely': { file: `${F}/veturitori-nayttely-tiiliseina.jpg`, widths: [480, 800, 1200, 1600] },
+    'veturitori-halli': { file: `${W}/veturitori-halli.jpg`, widths: [480, 800, 1200, 1600] },
+    'veturitori-parvi': { file: `${W}/veturitori-parvi.jpg`, widths: [480, 800, 1200] },
+    'veturitori-seinat': { file: `${W}/veturitori-parvi-seinat.jpg`, widths: [480, 800, 1200] },
+    'veturitori-portaat': { file: `${F}/veturitori-portaat.jpg`, widths: [400, 640, 960] },
+    'veturitori-ilta': { file: `${F}/veturitori-ilta.jpg`, widths: [400, 640, 960] },
+    abeli: { file: `${W}/galleria-abeli.jpg`, widths: [480, 800, 1200, 1536] },
+    kirjasto: { file: `${W}/kuukauden-taiteilija-paakirjasto.jpg`, widths: [480, 800, 1200, 1600] },
+    'kirjasto-2': { file: `${F}/kuukauden-taiteilija-2.jpg`, widths: [400, 640, 960] },
+    poleeni: { file: `${W}/poleeni-nayttelysali.jpg`, widths: [480, 800, 1000] },
+    'poleeni-veistokset': { file: `${W}/poleeni-nayttelysali-veistokset.jpg`, widths: [480, 800, 1000] },
+    'poleeni-2': { file: `${W}/poleeni-nayttelysali-2.jpg`, widths: [480, 800, 1000] },
+
+    // Summer at Iso-Pappila
+    'iso-pappila': { file: `${W}/iso-pappila-kuvataidepaiva-2026.jpg`, widths: [480, 800, 1200] },
+    'iso-pappila-konsertti': { file: `${W}/iso-pappila-kesanayttely-konsertti-2026.jpg`, widths: [480, 800, 1200] },
+    'schjerfbeck-paiva': { file: `${W}/iso-pappila-schjerfbeck-paiva-2026.jpg`, widths: [480, 800, 1200] },
+
+    // Courses, art school, trips, history
+    'kuvataidekoulu-grafiikka': { file: `${F}/kuvataidekoulu-grafiikka.jpg`, widths: [400, 640, 960, 1440] },
+    'kuvataidekoulu-maalaus': { file: `${F}/kuvataidekoulu-maalaus.jpg`, widths: [400, 640, 960, 1440] },
+    'taideretki': { file: `${W}/taideretki-ryhma.jpg`, widths: [480, 800, 1200, 1600] },
+    'taideretki-2': { file: `${W}/taideretki-ryhma-2.jpg`, widths: [480, 800, 1200, 1600] },
+    triennaali: { file: `${W}/triennaali-2023-ryhmakuva.jpg`, widths: [480, 800, 1000] },
+    'historiikki-1996': { file: `${W}/historiikki-30v-1996.png`, widths: [400, 640, 960, 1226] },
+
+    // Brand textures made by the association for its anniversary pages
+    'tekstuuri-sivellin': { file: `${B}/oranssi-sivellin-1.jpg`, widths: [640, 1280, 1920] },
+    'tekstuuri-2': { file: `${B}/oranssi-tekstuuri-2.jpg`, widths: [640, 1280, 1920] },
+  },
 }

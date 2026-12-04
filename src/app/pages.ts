@@ -1,14 +1,35 @@
 /**
- * PROJECT WIRING: which layout and page component render each route of src/routes.ts.
- *
- * STARTER: points to the neutral test interface in src/examples. When the real design starts,
- * build the project's own layout and pages (e.g. src/layout, src/pages, src/components), map
- * them here, and delete src/examples.
+ * PROJECT WIRING: the layout and page component of each route in src/routes.ts.
+ * Pages are eager (small site, every route prerendered); the contact page holds the form.
  */
 import type { ComponentType } from 'react'
-import { ExampleLayout, ExampleNotFound, examplePages } from '../examples/pages'
+import { Layout as SiteLayout } from '../layout/Layout'
+import Artists from '../pages/Artists'
+import Contact from '../pages/Contact'
+import Courses from '../pages/Courses'
+import Exhibitions from '../pages/Exhibitions'
+import Home from '../pages/Home'
+import Membership from '../pages/Membership'
+import NotFound from '../pages/NotFound'
+import Privacy from '../pages/Privacy'
+import Society from '../pages/Society'
+import Studio from '../pages/Studio'
+import { Abeli, Library, Veturitori } from '../pages/Venue'
 
-export const Layout: ComponentType = ExampleLayout
-export const NotFoundPage: ComponentType = ExampleNotFound
+export const Layout: ComponentType = SiteLayout
+export const NotFoundPage: ComponentType = NotFound
 /** Route id → page component (every page route needs one). */
-export const pages: Record<string, ComponentType> = examplePages
+export const pages: Record<string, ComponentType> = {
+  home: Home,
+  exhibitions: Exhibitions,
+  artists: Artists,
+  veturitori: Veturitori,
+  abeli: Abeli,
+  library: Library,
+  studio: Studio,
+  courses: Courses,
+  membership: Membership,
+  society: Society,
+  contact: Contact,
+  privacy: Privacy,
+}

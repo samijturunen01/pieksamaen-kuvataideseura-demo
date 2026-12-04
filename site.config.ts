@@ -114,31 +114,33 @@ export const site = {
   locales: ['fi'],
   deployment: {
     repository: 'pieksamaen-kuvataideseura-demo',
-    githubOwner: '',
+    githubOwner: 'samijturunen01',
     productionUrl: '',
   },
   business: {
-    legalName: '',
-    businessId: '',
-    phone: '',
-    email: '',
-    address: { street: '', postalCode: '', city: '', country: 'FI' },
-    areaServed: [],
-    sameAs: [],
-    schemaType: 'LocalBusiness',
+    legalName: 'Pieksämäen Kuvataideseura ry',
+    businessId: '0932658-4',
+    phone: '040 551 88 22',
+    email: 'pieksamaenkuvataideseura@gmail.com',
+    // The association has no public office: the postal address (Saarantie 10) and the members'
+    // studio are not customer-facing locations, so no street address goes to structured data.
+    address: { street: '', postalCode: '', city: 'Pieksämäki', country: 'FI' },
+    areaServed: ['Pieksämäki', 'Etelä-Savo'],
+    sameAs: ['https://www.facebook.com/pieksamaenkuvataideseura', 'https://www.instagram.com/pieksamaenkuvataideseura/'],
+    schemaType: 'NGO',
   },
   seo: {
     titleTemplate: '%s | Pieksämäen Kuvataideseura ry',
-    ogImage: '',
-    ogImageAlt: '',
+    ogImage: 'og.jpg',
+    ogImageAlt: 'Pieksämäen Kuvataideseuran oranssi logo ja teksti 60 vuotta',
   },
   forms: {
     captchaAction: 'contact',
   },
   privacy: {
-    updated: '2026-12-03',
+    updated: '2026-12-04',
     retention: {},
-    embeds: [],
+    embeds: ['google-maps'],
   },
   integrations: {
     analytics: { selected: false, provider: 'ga4' },
@@ -146,6 +148,6 @@ export const site = {
     payments: { selected: false, provider: '' },
   },
   performance: {
-    preloadFonts: [],
+    preloadFonts: ['outfit-latin-wght-normal', 'bitter-latin-wght-normal'],
   },
 } satisfies SiteConfig as SiteConfig

@@ -7,13 +7,31 @@
 @source not "../../tests";
 
 /*
- * Hades Design starter – TECHNICAL base styles only.
- * No palette, no fonts, no component styles: every customer gets an original design system.
- * Define the customer's tokens in @theme (colours, fonts, spacing scale …) and build the design
- * in the project's own components.
+ * Pieksämäen Kuvataideseura – design system "Vedos" (a print proof: four oranges in register).
+ * Every token comes from the logo (docs/PROJECT_STATUS.md → Brand kit):
+ *   apricot #F6A957 · coral #EF7E3A · ember #EC6502 · flame #EF7B00 (measured from the logo file)
+ *   graphite #555553 (the "60 vuotta" lockup) · rust = ember darkened for text
+ *   paper, wash, line, ink and night are neutrals tinted toward the logo's orange.
  */
 @theme {
-  /* Customer design tokens, e.g. --color-brand: …; --font-display: …; */
+  --color-paper: #fff8f1;
+  --color-wash: #fcebda;
+  --color-line: #ebd3be;
+  --color-ink: #2a1a10;
+  --color-graphite: #555553;
+  --color-apricot: #f6a957;
+  --color-coral: #ef7e3a;
+  --color-ember: #ec6502;
+  --color-flame: #ef7b00;
+  --color-rust: #a64300;
+  --color-night: #1f140d;
+  --color-night-2: #2b1c12;
+  --color-dim: #d9c6b6;
+
+  --font-display: 'Outfit Variable', 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Bitter Variable', 'Bitter', Georgia, serif;
+
+  --ease-print: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 @layer base {
@@ -110,4 +128,427 @@
   width: 1px;
   height: 1px;
   overflow: hidden;
+}
+
+/* ============================================================================================
+ * Design – base typography
+ * ========================================================================================== */
+@layer base {
+  :root {
+    --header-offset: 76px;
+    --page-pad: 1.25rem;
+  }
+  @media (min-width: 768px) {
+    :root {
+      --page-pad: 2.5rem;
+    }
+  }
+  html {
+    background: var(--color-paper);
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    font-optical-sizing: auto;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-apricot);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-ember);
+    outline-offset: 3px;
+  }
+  .on-night :focus-visible {
+    outline-color: var(--color-apricot);
+  }
+}
+
+/* ============================================================================================
+ * Components
+ * ========================================================================================== */
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 82rem;
+    margin-inline: auto;
+    padding-inline: var(--page-pad);
+  }
+
+  /* Eyebrow label: uppercase, tracked, like the wordmark */
+  .eyebrow {
+    font-family: var(--font-display);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-rust);
+  }
+  .on-night .eyebrow {
+    color: var(--color-apricot);
+  }
+
+  /* Display sizes */
+  .display-xl {
+    font-size: clamp(2.5rem, 1.4rem + 4.6vw, 5.25rem);
+    font-weight: 650;
+    line-height: 1;
+    letter-spacing: -0.025em;
+  }
+  .display-lg {
+    font-size: clamp(2rem, 1.3rem + 2.8vw, 3.5rem);
+    font-weight: 620;
+    letter-spacing: -0.02em;
+  }
+  .display-md {
+    font-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.25rem);
+    font-weight: 600;
+  }
+  .lead {
+    font-size: clamp(1.125rem, 1.02rem + 0.45vw, 1.3125rem);
+    line-height: 1.6;
+  }
+
+  /* Prose links */
+  .link {
+    color: var(--color-rust);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    transition: color 0.2s, text-decoration-thickness 0.2s;
+  }
+  .link:hover {
+    color: var(--color-ink);
+    text-decoration-thickness: 2px;
+  }
+  .on-night .link {
+    color: var(--color-apricot);
+  }
+  .on-night .link:hover {
+    color: var(--color-paper);
+  }
+
+  /* Buttons – the primary carries the logo's ember with a "registration" offset shadow in apricot */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 3rem;
+    padding: 0.8rem 1.35rem;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1rem;
+    line-height: 1.2;
+    border-radius: 0.125rem;
+    transition:
+      transform 0.25s var(--ease-print),
+      box-shadow 0.25s var(--ease-print),
+      background-color 0.2s,
+      color 0.2s;
+  }
+  .btn-primary {
+    background: var(--color-ember);
+    color: var(--color-ink);
+    box-shadow: 5px 5px 0 var(--color-apricot);
+  }
+  .btn-primary:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 7px 7px 0 var(--color-apricot);
+  }
+  .btn-primary:active {
+    transform: translate(3px, 3px);
+    box-shadow: 0 0 0 var(--color-apricot);
+  }
+  .btn-secondary {
+    color: var(--color-ink);
+    box-shadow: inset 0 0 0 2px var(--color-ink);
+  }
+  .btn-secondary:hover {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+  .on-night .btn-secondary {
+    color: var(--color-paper);
+    box-shadow: inset 0 0 0 2px var(--color-paper);
+  }
+  .on-night .btn-secondary:hover {
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+  .btn .arrow {
+    transition: transform 0.25s var(--ease-print);
+  }
+  .btn:hover .arrow {
+    transform: translateX(3px);
+  }
+
+  /* Motif 1 – the colour bar: the logo's four oranges side by side, like a printer's control strip */
+  .colorbar {
+    display: flex;
+    height: 0.5rem;
+  }
+  .colorbar > span {
+    flex: 1;
+  }
+  .colorbar > span:nth-child(1) {
+    background: var(--color-apricot);
+  }
+  .colorbar > span:nth-child(2) {
+    background: var(--color-coral);
+  }
+  .colorbar > span:nth-child(3) {
+    background: var(--color-ember);
+  }
+  .colorbar > span:nth-child(4) {
+    background: var(--color-flame);
+  }
+
+  /* Motif 2 – the banded stem of the wordmark's E: alternating light / deep blocks */
+  .stem {
+    width: 0.625rem;
+    background: repeating-linear-gradient(
+      to bottom,
+      var(--color-ember) 0 1.1rem,
+      var(--color-apricot) 1.1rem 2.2rem
+    );
+  }
+
+  /* Motif 3 – the apex of the Λ: the small deep triangle used as a list marker */
+  .apex-list > li {
+    position: relative;
+    padding-left: 1.6rem;
+  }
+  .apex-list > li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.5em;
+    width: 0.8rem;
+    height: 0.6rem;
+    background: linear-gradient(to right, var(--color-apricot) 50%, var(--color-ember) 50%);
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+  }
+
+  /* Photo frame: tonal blocks overlap the corner of the picture like the logo's letter parts */
+  .frame {
+    position: relative;
+  }
+  .frame::after {
+    content: '';
+    position: absolute;
+    pointer-events: none;
+    width: clamp(2.5rem, 8%, 4.5rem);
+    aspect-ratio: 1 / 2;
+    background: linear-gradient(to bottom, var(--color-apricot) 0 33.3%, var(--color-ember) 33.3% 66.6%, var(--color-coral) 66.6%);
+    mix-blend-mode: multiply;
+  }
+  .frame-br::after {
+    right: -0.6rem;
+    bottom: -0.6rem;
+  }
+  .frame-tl::after {
+    left: -0.6rem;
+    top: -0.6rem;
+  }
+
+  /* Cards on paper */
+  .panel {
+    background: #fff;
+    box-shadow: 0 0 0 1px var(--color-line);
+  }
+
+  /* Tables */
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.98rem;
+  }
+  .data-table th,
+  .data-table td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.85rem 1rem 0.85rem 0;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .data-table thead th {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.8125rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-graphite);
+    border-bottom: 2px solid var(--color-ink);
+  }
+
+  /* Form controls */
+  .field-label {
+    display: block;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+  }
+  .field-control {
+    display: block;
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.7rem 0.9rem;
+    background: #fff;
+    border: 1.5px solid #a08b7a;
+    border-radius: 0.125rem;
+    font: inherit;
+    color: var(--color-ink);
+    transition:
+      border-color 0.15s,
+      box-shadow 0.15s;
+  }
+  .field-control:focus-visible {
+    outline: none;
+    border-color: var(--color-ember);
+    box-shadow: 0 0 0 3px var(--color-apricot);
+  }
+  .field-control[aria-invalid='true'] {
+    border-color: #b42318;
+  }
+  select.field-control {
+    appearance: none;
+    background-image: linear-gradient(45deg, transparent 50%, var(--color-ink) 50%), linear-gradient(135deg, var(--color-ink) 50%, transparent 50%);
+    background-position:
+      calc(100% - 1.25rem) 55%,
+      calc(100% - 0.9rem) 55%;
+    background-size: 0.35rem 0.35rem;
+    background-repeat: no-repeat;
+    padding-right: 2.5rem;
+  }
+  .choice {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    min-height: 2.9rem;
+    padding: 0.55rem 0.9rem;
+    background: #fff;
+    border: 1.5px solid var(--color-line);
+    border-radius: 0.125rem;
+    font-family: var(--font-display);
+    font-weight: 500;
+    transition:
+      border-color 0.15s,
+      background-color 0.15s;
+  }
+  .choice:hover {
+    border-color: var(--color-coral);
+  }
+  .choice:has(input:checked) {
+    border-color: var(--color-ember);
+    background: var(--color-wash);
+  }
+  .choice input {
+    width: 1.15rem;
+    height: 1.15rem;
+    accent-color: var(--color-ember);
+    flex: none;
+  }
+
+  /* Accordion */
+  .faq summary {
+    list-style: none;
+  }
+  .faq summary::-webkit-details-marker {
+    display: none;
+  }
+  .faq .faq-icon {
+    transition: transform 0.3s var(--ease-print);
+  }
+  .faq[open] .faq-icon {
+    transform: rotate(45deg);
+  }
+}
+
+/* ============================================================================================
+ * Signature hero moment – "Kohdistus" (registration)
+ * The four colour layers of the wordmark's Ä start out of register, like the first pull of a
+ * four-colour print, and slide into place. html.intro exists only on a fresh home page load
+ * without reduced motion; everything else shows the final state. Transforms only (no layout).
+ * ========================================================================================== */
+.reg-layer,
+.reg-dots {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+html.intro .reg-base {
+  animation: reg-base 1.25s var(--ease-print) 0.1s both;
+}
+html.intro .reg-light {
+  animation: reg-light 1.25s var(--ease-print) 0.1s both;
+}
+html.intro .reg-deep {
+  animation: reg-deep 1.25s var(--ease-print) 0.18s both;
+}
+html.intro .reg-dots {
+  animation: reg-dots 0.55s cubic-bezier(0.3, 1.6, 0.5, 1) 0.95s both;
+}
+@keyframes reg-base {
+  from {
+    transform: translate(16px, 12px);
+    opacity: 0.35;
+  }
+}
+@keyframes reg-light {
+  from {
+    transform: translate(-34px, 10px);
+    opacity: 0;
+  }
+}
+@keyframes reg-deep {
+  from {
+    transform: translate(26px, -34px);
+    opacity: 0;
+  }
+}
+@keyframes reg-dots {
+  from {
+    transform: translateY(-22px) scale(0.3);
+    opacity: 0;
+  }
+}
+
+/* Scroll reveals (progressive: only with JS, and IntersectionObserver adds .is-in) */
+html.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.7s var(--ease-print),
+    transform 0.7s var(--ease-print);
+}
+html.js [data-reveal].is-in {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.js [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Mobile menu panel */
+.menu-panel[hidden] {
+  display: none;
 }
