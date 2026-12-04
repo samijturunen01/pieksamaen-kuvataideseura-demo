@@ -8,6 +8,7 @@ import { ColorBar, CtaLink, SectionHead } from '../components/ui'
 import { EmailLink, ExternalLink, PhoneLink } from '../core/media/links'
 import { ResponsiveImage, type ImageName } from '../core/media/ResponsiveImage'
 import { endIntro, hasIntro } from '../core/intro'
+import { asset } from '../core/runtime'
 import { CONTACT, FACTS, MEMBER_VOICES, VENUES } from '../data/content'
 
 const PATHS: { to: string; no: string; title: string; text: string; image: ImageName; alt: string }[] = [
@@ -97,7 +98,7 @@ function Hero() {
               fill
               sizes="(min-width: 1312px) 640px, (min-width: 1024px) 48vw, calc(100vw - 2 * var(--page-pad))"
               alt="Kurssilaiset kokoontuneina pöydän ääreen katsomaan kasvivärein kuvioituja kankaita Pieksämäen Kuvataideseuran ekoprinttikurssilla Iso-Pappilassa elokuussa 2026."
-              imgClassName="h-full w-full object-cover object-[45%_50%]"
+              imgClassName="h-full w-full object-cover object-[45%_22%]"
             />
           </div>
           <GlyphA register blend className="pointer-events-none absolute -bottom-6 -left-3 w-[30%] max-w-[11rem] md:-left-8 lg:-bottom-10 lg:-left-16 lg:w-[34%] lg:max-w-[15rem]" />
@@ -126,7 +127,7 @@ function Paths() {
                   onFocus={() => setActive(i)}
                   className="group grid grid-cols-[3.25rem_1fr_auto] items-start gap-4 py-7 md:grid-cols-[4.5rem_1fr_auto] md:py-8"
                 >
-                  <span aria-hidden="true" className={`font-display text-2xl font-semibold tabular-nums transition-colors md:text-3xl ${active === i ? 'text-ember' : 'text-graphite'}`}>
+                  <span aria-hidden="true" className={`font-display text-2xl font-semibold tabular-nums transition-colors md:text-3xl ${active === i ? 'text-rust' : 'text-graphite'}`}>
                     {p.no}
                   </span>
                   <span>
@@ -164,14 +165,16 @@ function Paths() {
 function Jubilee() {
   return (
     <section aria-labelledby="jubilee-title" className="on-night relative overflow-hidden bg-night text-paper">
-      <div className="pointer-events-none absolute inset-0 opacity-35" aria-hidden="true" data-drift="6">
-        <ResponsiveImage name="tekstuuri-sivellin" fill alt="" sizes="100vw" imgClassName="h-full w-full object-cover mix-blend-screen" />
-      </div>
       <div className="wrap relative grid gap-12 py-20 md:py-28 lg:grid-cols-[1fr_1.1fr] lg:items-center">
         <div data-reveal>
           <p className="eyebrow">Juhlavuosi 2026</p>
           <h2 id="jubilee-title" className="mt-4 font-display">
-            <span className="block font-body text-[clamp(5rem,3rem+9vw,10rem)] font-bold leading-[0.85] text-apricot">60</span>
+            <span
+              className="block bg-apricot bg-cover bg-center bg-clip-text font-body text-[clamp(6rem,3rem+12vw,13rem)] font-extrabold leading-[0.82] text-transparent"
+              style={{ backgroundImage: `url(${asset('images/tekstuuri-2-1280.webp')})` }}
+            >
+              60
+            </span>
             <span className="display-lg mt-3 block">vuotta yhdessä</span>
           </h2>
         </div>

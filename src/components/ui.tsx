@@ -69,8 +69,8 @@ export function SectionHead({
 /** Small fact row: label + value. */
 export function Fact({ label, children }: { label: string; children: ReactNode }) {
   return (
-    <div className="border-t border-line pt-3">
-      <dt className="font-display text-[0.8125rem] font-semibold uppercase tracking-[0.12em] text-graphite">{label}</dt>
+    <div className="border-t border-line pt-3 [.on-night_&]:border-white/15">
+      <dt className="font-display text-[0.8125rem] font-semibold uppercase tracking-[0.12em] text-graphite [.on-night_&]:text-dim">{label}</dt>
       <dd className="mt-1">{children}</dd>
     </div>
   )

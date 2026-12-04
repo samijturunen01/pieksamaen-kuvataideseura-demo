@@ -22,7 +22,7 @@ export default function Privacy() {
           <PrivacyNotice
             forms={allForms}
             fieldNames={FIELD_NAMES}
-            className="max-w-3xl space-y-5 text-lg"
+            className="max-w-3xl space-y-5 text-lg [overflow-wrap:anywhere] [&_section_p]:mt-2 [&_section_ul]:mt-3"
             headingClassName="mt-12 font-display text-2xl font-semibold"
             listClassName="apex-list space-y-2"
             linkClassName="link"

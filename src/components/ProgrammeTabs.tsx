@@ -46,6 +46,8 @@ export function ProgrammeList({ id, fromYear = 2026 }: { id: ProgrammeId; fromYe
                           {s.title && <span className="italic"> – {s.title}</span>}
                           {s.note && <span className="block text-sm text-graphite">{s.note}</span>}
                         </>
+                      ) : st === 'past' ? (
+                        <span className="text-graphite">–</span>
                       ) : (
                         <span className="font-display text-sm font-semibold uppercase tracking-[0.1em] text-rust">Vapaa vuoro</span>
                       )}

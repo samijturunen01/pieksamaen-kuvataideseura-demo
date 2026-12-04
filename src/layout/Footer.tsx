@@ -22,7 +22,7 @@ export function Footer() {
   return (
     <footer className="on-night bg-night text-paper">
       <ColorBar />
-      <div className="wrap grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr] lg:gap-10">
+      <div className="wrap grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.25fr_1.3fr_1fr_0.8fr] lg:gap-10">
         <div>
           <img src={asset('logo.svg')} alt="Pieksämäen Kuvataideseura" width={2225} height={486} loading="lazy" className="h-auto w-[15rem]" />
           <p className="mt-6 max-w-sm text-dim">
@@ -36,7 +36,7 @@ export function Footer() {
           <h2 className="eyebrow">Yhteystiedot</h2>
           <ul className="mt-4 space-y-2 font-display">
             <li>
-              <EmailLink email={CONTACT.email} location="footer" className="link break-all">
+              <EmailLink email={CONTACT.email} location="footer" className="link text-[0.95rem] [overflow-wrap:anywhere]">
                 {CONTACT.email}
               </EmailLink>
             </li>

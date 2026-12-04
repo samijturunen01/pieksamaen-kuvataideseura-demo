@@ -38,7 +38,7 @@ export default function Society() {
       <section aria-labelledby="facts-title" className="py-20 md:py-24">
         <div className="wrap grid gap-12 lg:grid-cols-[1fr_1.2fr]">
           <SectionHead eyebrow="Lyhyesti" title="Taiteilijoiden ja taiteen ystävien seura" id="facts-title" />
-          <dl className="grid grid-cols-2 gap-x-8 gap-y-10">
+          <dl className="grid gap-x-8 gap-y-10 sm:grid-cols-2">
             {[
               ['Perustettu', FACTS.founded],
               ['Rekisteröity', FACTS.registered],
