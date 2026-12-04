@@ -74,7 +74,7 @@ All photos and logos are the association's own (website / own Facebook page) –
 
 ## Deployment status
 
-See table at the top; deployed via `deploy.yml` (DEPLOY_ENABLED=true on this repository only).
+Deployed 2026-12-04 via `deploy.yml` (DEPLOY_ENABLED=true on this repository only; Pages source GitHub Actions). CI and deploy runs green (139 tests in CI). Live check: all routes 200, unknown URL 404, noindex on every page, footer "Konseptidemo"; `LIVE_URL=https://samijturunen01.github.io npx playwright test --project=desktop` → 70 passed, 1 skipped.
 
 ## Next recommended action
 
