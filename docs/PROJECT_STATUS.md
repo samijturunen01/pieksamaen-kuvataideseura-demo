@@ -80,6 +80,8 @@ Deployed 2026-12-04 via `deploy.yml` (DEPLOY_ENABLED=true on this repository onl
 
 Redeployed 2026-12-05 (commit 379a8d2, links to the old website removed): CI and deploy green; all 12 live routes return 200 with zero references to pieksamaenkuvataideseura.fi; live site tests 9/9 passed.
 
+Redeployed 2026-12-05 (commit 9006240, Historia page + 30 articles + rules PDF): CI and deploy green; /seura/historia, articles and both PDFs return 200 live (PDFs application/pdf); live site tests 12/12 passed, no page references the old domain.
+
 ## Next recommended action
 
 Present the demo and the PDF report to the association; collect the confirmations listed in docs/CONTENT_SOURCES.md.
