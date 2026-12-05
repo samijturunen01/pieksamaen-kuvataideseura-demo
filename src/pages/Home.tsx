@@ -10,6 +10,7 @@ import { ResponsiveImage, type ImageName } from '../core/media/ResponsiveImage'
 import { endIntro, hasIntro } from '../core/intro'
 import { asset } from '../core/runtime'
 import { CONTACT, FACTS, MEMBER_VOICES, VENUES } from '../data/content'
+import { historyPath } from '../data/history/articles'
 
 const PATHS: { to: string; no: string; title: string; text: string; image: ImageName; alt: string }[] = [
   {
@@ -217,7 +218,7 @@ function Voices() {
     <section aria-labelledby="voices-title" className="bg-wash py-20 md:py-28">
       <div className="wrap">
         <SectionHead eyebrow="Jäsenten sanoin" title="Miltä mukana oleminen tuntuu" id="voices-title">
-          Poimintoja seuran 60-vuotishistoriikkiin kirjoitetuista jäsenten muistoista, sanatarkasti.
+          Poimintoja seuran verkkohistoriikkiin kirjoitetuista jäsenten muistoista, sanatarkasti.
         </SectionHead>
         <div className="mt-12 grid gap-8 md:grid-cols-2 md:gap-12">
           {MEMBER_VOICES.map((v, i) => (
@@ -227,7 +228,10 @@ function Voices() {
               </span>
               <blockquote className="pl-12 font-display text-[1.45rem] font-medium leading-snug md:text-[1.7rem]">{v.quote}</blockquote>
               <figcaption className="mt-5 pl-12 text-graphite">
-                <span className="font-display font-semibold text-ink">{v.name}</span>, {v.role}.
+                <span className="font-display font-semibold text-ink">{v.name}</span>, {v.role}.{' '}
+                <Link to={historyPath(v.article)} className="link text-sm">
+                  Lue koko kirjoitus
+                </Link>
               </figcaption>
             </figure>
           ))}

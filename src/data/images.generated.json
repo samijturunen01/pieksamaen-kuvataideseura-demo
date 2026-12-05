@@ -218,5 +218,598 @@
       1920
     ],
     "fallback": 1280
+  },
+  "historia-30-vuotisjuhlavuosi-1996-1": {
+    "width": 616,
+    "height": 268,
+    "widths": [
+      480,
+      616
+    ],
+    "fallback": 616
+  },
+  "historia-30-vuotisjuhlavuosi-1996-2": {
+    "width": 748,
+    "height": 523,
+    "widths": [
+      480,
+      748
+    ],
+    "fallback": 748
+  },
+  "historia-30-vuotisjuhlavuosi-1996-3": {
+    "width": 649,
+    "height": 451,
+    "widths": [
+      480,
+      649
+    ],
+    "fallback": 649
+  },
+  "historia-30-vuotisjuhlavuosi-1996-4": {
+    "width": 456,
+    "height": 622,
+    "widths": [
+      456
+    ],
+    "fallback": 456
+  },
+  "historia-30-vuotisjuhlavuosi-1996-5": {
+    "width": 731,
+    "height": 517,
+    "widths": [
+      480,
+      731
+    ],
+    "fallback": 731
+  },
+  "historia-30-vuotisjuhlavuosi-1996-6": {
+    "width": 490,
+    "height": 545,
+    "widths": [
+      480,
+      490
+    ],
+    "fallback": 490
+  },
+  "historia-30-vuotisjuhlavuosi-1996-7": {
+    "width": 605,
+    "height": 467,
+    "widths": [
+      480,
+      605
+    ],
+    "fallback": 605
+  },
+  "historia-30-vuotisjuhlavuosi-1996-8": {
+    "width": 682,
+    "height": 560,
+    "widths": [
+      480,
+      682
+    ],
+    "fallback": 682
+  },
+  "historia-30-vuotisjuhlavuosi-1996-9": {
+    "width": 650,
+    "height": 1200,
+    "widths": [
+      480,
+      650
+    ],
+    "fallback": 650
+  },
+  "historia-30-vuotisjuhlavuosi-1996-kansi": {
+    "width": 808,
+    "height": 1200,
+    "widths": [
+      480,
+      808
+    ],
+    "fallback": 808
+  },
+  "historia-ajatus-taiteilijaresidenssista-1": {
+    "width": 800,
+    "height": 1132,
+    "widths": [
+      480,
+      800
+    ],
+    "fallback": 800
+  },
+  "historia-ajatus-taiteilijaresidenssista-kansi": {
+    "width": 1600,
+    "height": 669,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-asematunnelin-maalaus-kansi": {
+    "width": 1600,
+    "height": 669,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-ekoprinttikurssi-2026-1": {
+    "width": 1200,
+    "height": 676,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-ekoprinttikurssi-2026-2": {
+    "width": 1200,
+    "height": 676,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-ekoprinttikurssi-2026-3": {
+    "width": 1200,
+    "height": 676,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-ekoprinttikurssi-2026-4": {
+    "width": 1200,
+    "height": 2132,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-ekoprinttikurssi-2026-5": {
+    "width": 1200,
+    "height": 2132,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-ekoprinttikurssi-2026-6": {
+    "width": 1200,
+    "height": 676,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-ekoprinttikurssi-2026-7": {
+    "width": 1200,
+    "height": 676,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-ekoprinttikurssi-2026-8": {
+    "width": 1200,
+    "height": 676,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-ekoprinttikurssi-2026-kansi": {
+    "width": 1600,
+    "height": 901,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-ihastuttava-iso-pappila-1": {
+    "width": 906,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      906
+    ],
+    "fallback": 800
+  },
+  "historia-iloinen-syystervehdys-maijalle-1": {
+    "width": 901,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      901
+    ],
+    "fallback": 800
+  },
+  "historia-iloinen-syystervehdys-maijalle-kansi": {
+    "width": 1600,
+    "height": 670,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-iso-pappila-kuuluu-meille-kaikille-1": {
+    "width": 827,
+    "height": 557,
+    "widths": [
+      480,
+      800,
+      827
+    ],
+    "fallback": 800
+  },
+  "historia-kaarina-karjalaisen-ajatuksia-1982-1995-1": {
+    "width": 399,
+    "height": 591,
+    "widths": [
+      399
+    ],
+    "fallback": 399
+  },
+  "historia-kaarina-karjalaisen-ajatuksia-1982-1995-2": {
+    "width": 494,
+    "height": 405,
+    "widths": [
+      480,
+      494
+    ],
+    "fallback": 494
+  },
+  "historia-kaarina-karjalaisen-ajatuksia-1982-1995-3": {
+    "width": 963,
+    "height": 711,
+    "widths": [
+      480,
+      800,
+      963
+    ],
+    "fallback": 800
+  },
+  "historia-katse-tulevaisuuteen-kansi": {
+    "width": 1600,
+    "height": 664,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-kuin-auringonkukka-varjosta-valoon-1": {
+    "width": 1200,
+    "height": 900,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-kuin-auringonkukka-varjosta-valoon-2": {
+    "width": 1200,
+    "height": 675,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-kuin-auringonkukka-varjosta-valoon-3": {
+    "width": 1200,
+    "height": 675,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-kuvataideseura-oven-avaajana-kansi": {
+    "width": 1600,
+    "height": 670,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-lapsuusmuisto-taiteilijaperheesta-kansi": {
+    "width": 1600,
+    "height": 673,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-lasten-ja-nuorten-kuvataideopetus-1": {
+    "width": 934,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      934
+    ],
+    "fallback": 800
+  },
+  "historia-lasten-ja-nuorten-kuvataideopetus-2": {
+    "width": 1200,
+    "height": 1498,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-lasten-ja-nuorten-kuvataideopetus-kansi": {
+    "width": 1600,
+    "height": 670,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-marja-riitta-mustosen-muistoja-kansi": {
+    "width": 1600,
+    "height": 671,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-mirja-karjalaisen-muisto-1": {
+    "width": 904,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      904
+    ],
+    "fallback": 800
+  },
+  "historia-mirja-karjalaisen-muisto-2": {
+    "width": 904,
+    "height": 1200,
+    "widths": [
+      480,
+      800,
+      904
+    ],
+    "fallback": 800
+  },
+  "historia-muistoja-puheenjohtajakaudelta-kansi": {
+    "width": 1600,
+    "height": 667,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-nayttelyyn-osallistuminen-on-tyota-ja-juhlaa-kansi": {
+    "width": 1600,
+    "height": 666,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-nuorten-taiteilijoiden-triennaali-2": {
+    "width": 1017,
+    "height": 717,
+    "widths": [
+      480,
+      800,
+      1017
+    ],
+    "fallback": 800
+  },
+  "historia-nuorten-taiteilijoiden-triennaali-3": {
+    "width": 1015,
+    "height": 715,
+    "widths": [
+      480,
+      800,
+      1015
+    ],
+    "fallback": 800
+  },
+  "historia-nuorten-taiteilijoiden-triennaali-4": {
+    "width": 1200,
+    "height": 798,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-nuorten-taiteilijoiden-triennaali-kansi": {
+    "width": 1422,
+    "height": 596,
+    "widths": [
+      480,
+      960,
+      1422
+    ],
+    "fallback": 960
+  },
+  "historia-onnea-60-v-raija-vauhkonen-1": {
+    "width": 1200,
+    "height": 866,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-onnea-60-v-raija-vauhkonen-2": {
+    "width": 1200,
+    "height": 893,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-onnea-60-v-raija-vauhkonen-3": {
+    "width": 1200,
+    "height": 903,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-onnea-60-vuotta-hinni-kansi": {
+    "width": 1600,
+    "height": 670,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-paluu-maalaamisen-pariin-kansi": {
+    "width": 1600,
+    "height": 670,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-suuntavaisto-ei-kadonnut-lopullisesti-kansi": {
+    "width": 1600,
+    "height": 675,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-taide-antaa-uusia-ystavia-kansi": {
+    "width": 1600,
+    "height": 669,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-taide-elamyksia-faaborgissa-1": {
+    "width": 1200,
+    "height": 789,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-taide-elamyksia-faaborgissa-2": {
+    "width": 788,
+    "height": 1200,
+    "widths": [
+      480,
+      788
+    ],
+    "fallback": 788
+  },
+  "historia-taide-elamyksia-faaborgissa-3": {
+    "width": 794,
+    "height": 1200,
+    "widths": [
+      480,
+      794
+    ],
+    "fallback": 794
+  },
+  "historia-taideleiri-porsaskosken-myllylla-1995-1": {
+    "width": 1200,
+    "height": 1472,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "fallback": 800
+  },
+  "historia-tapahtumia-2013-2016-kansi": {
+    "width": 1600,
+    "height": 673,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-topin-gallerian-talkoissa-kansi": {
+    "width": 1600,
+    "height": 670,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
+  },
+  "historia-vierailu-heimo-karttusen-luona-kansi": {
+    "width": 1600,
+    "height": 667,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "fallback": 960
   }
 }

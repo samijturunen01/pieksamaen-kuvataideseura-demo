@@ -13,6 +13,7 @@ const footerLinks = [
   { to: '/kurssit', label: 'Kurssit ja tapahtumat' },
   { to: '/jasenyys', label: 'Jäsenyys' },
   { to: '/seura', label: 'Seura' },
+  { to: '/seura/historia', label: 'Historia' },
   { to: '/yhteystiedot', label: 'Yhteystiedot' },
 ]
 

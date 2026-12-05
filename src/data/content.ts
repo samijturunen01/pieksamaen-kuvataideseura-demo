@@ -329,20 +329,19 @@ export const MEMBER_LINKS: readonly { name: string; title?: string; url: string;
   { name: 'Margaretha Zidani', url: 'https://www.instagram.com/marga_leetta_art/', label: 'Instagram' },
 ]
 
-/**
- * Words of members, quoted verbatim from the association's 60th-anniversary history blog
- * (source URLs in docs/CONTENT_SOURCES.md). Not linked: the new site replaces the old one.
- */
+/** Words of members, quoted verbatim from the association's online history (src/data/history). */
 export const MEMBER_VOICES = [
   {
     quote: 'Avajaisissa on aina paikalla taiteilijoita kertomassa teoksistaan. Se antaa katsomiseen uutta näkökulmaa.',
     name: 'Terttu Kivimäki',
     role: 'naarajärveläinen kuva- ja muun taiteen ystävä',
+    article: 'taide-antaa-uusia-ystavia',
   },
   {
     quote: 'Uutta puhtia tekemiseen hain ja sainkin seuran järjestämiltä kesäkursseilta, niillä oli laadukas opetus ja innostava ilmapiiri.',
     name: 'Raili Saloviin',
     role: 'taiteilijajäsen',
+    article: 'paluu-maalaamisen-pariin',
   },
 ] as const
 

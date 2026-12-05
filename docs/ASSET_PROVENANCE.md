@@ -34,3 +34,76 @@ Checked 4.12.2026. All photographs and brand files are the association's own (pu
 Facebook raw files (`source-assets/facebook-raw/`, git-ignored) were unpacked from two bundles (3 + 80 photos); `photos.json` there lists each photo's URL. No licence plates or other personal data visible in the selected photos; course participants appear as published by the association.
 
 Third-party brand logos: none used (supporters are listed as text).
+
+## Online history and documents (migrated 5.12.2026)
+
+Downloaded on 5.12.2026 from the association's own website (history blog posts and their featured images) so the new site does not depend on the old one. Same authorisation as above. Pictures of artworks are published as the association and the writers published them in the history blog, with the artist named in the caption. Covers named `-kansi` are mostly the association's orange watercolour textures; they appear as decorative card and header bands (empty alt). Every other picture has its own alt text in `src/data/history/bodies/*.json`. Originals wider than 2000 px were downscaled to 2000 px (JPEG q88) before committing; the pipeline never uses more than 1600 px.
+
+| Local file (`source-assets/original/historia/…`) | Pipeline name | Original source |
+|---|---|---|
+| 30-vuotisjuhlavuosi-1996-1.jpg | historia-30-vuotisjuhlavuosi-1996-1 | …/uploads/2026/10/30v_2.jpg |
+| 30-vuotisjuhlavuosi-1996-2.jpg | historia-30-vuotisjuhlavuosi-1996-2 | …/uploads/2026/11/30vuotta_1.jpg |
+| 30-vuotisjuhlavuosi-1996-3.jpg | historia-30-vuotisjuhlavuosi-1996-3 | …/uploads/2026/11/30v.jpg.jpg |
+| 30-vuotisjuhlavuosi-1996-4.jpg | historia-30-vuotisjuhlavuosi-1996-4 | …/uploads/2026/11/30vuotta_4.jpg |
+| 30-vuotisjuhlavuosi-1996-5.jpg | historia-30-vuotisjuhlavuosi-1996-5 | …/uploads/2026/11/30vuotta_5.jpg |
+| 30-vuotisjuhlavuosi-1996-6.jpg | historia-30-vuotisjuhlavuosi-1996-6 | …/uploads/2026/11/30vuotta_6.jpg |
+| 30-vuotisjuhlavuosi-1996-7.jpg | historia-30-vuotisjuhlavuosi-1996-7 | …/uploads/2026/11/30v_7.jpg |
+| 30-vuotisjuhlavuosi-1996-8.jpg | historia-30-vuotisjuhlavuosi-1996-8 | …/uploads/2026/11/30vuotta_nakyma.jpg |
+| 30-vuotisjuhlavuosi-1996-9.jpg | historia-30-vuotisjuhlavuosi-1996-9 | …/uploads/2026/11/30v_lehtileike.jpg |
+| 30-vuotisjuhlavuosi-1996-kansi.jpg | historia-30-vuotisjuhlavuosi-1996-kansi | …/uploads/2026/11/unnamed-file.jpg |
+| ajatus-taiteilijaresidenssista-1.jpg | historia-ajatus-taiteilijaresidenssista-1 | …/uploads/2023/09/triennaali_juliste-1.jpg |
+| ajatus-taiteilijaresidenssista-kansi.jpg | historia-ajatus-taiteilijaresidenssista-kansi | …/uploads/2026/10/IMG_2036-scaled.jpeg |
+| asematunnelin-maalaus-kansi.jpg | historia-asematunnelin-maalaus-kansi | …/uploads/2026/10/IMG_2047-scaled.jpeg |
+| ekoprinttikurssi-2026-1.jpg | historia-ekoprinttikurssi-2026-1 | …/uploads/2026/08/20260816_154806.jpg |
+| ekoprinttikurssi-2026-2.jpg | historia-ekoprinttikurssi-2026-2 | …/uploads/2026/08/20260816_154809.jpg |
+| ekoprinttikurssi-2026-3.jpg | historia-ekoprinttikurssi-2026-3 | …/uploads/2026/08/20260816_152332.jpg |
+| ekoprinttikurssi-2026-4.jpg | historia-ekoprinttikurssi-2026-4 | …/uploads/2026/08/20260816_151624-scaled.jpg |
+| ekoprinttikurssi-2026-5.jpg | historia-ekoprinttikurssi-2026-5 | …/uploads/2026/08/20260816_152343-scaled.jpg |
+| ekoprinttikurssi-2026-6.jpg | historia-ekoprinttikurssi-2026-6 | …/uploads/2026/08/20260816_155028.jpg |
+| ekoprinttikurssi-2026-7.jpg | historia-ekoprinttikurssi-2026-7 | …/uploads/2026/08/20260816_153122.jpg |
+| ekoprinttikurssi-2026-8.jpg | historia-ekoprinttikurssi-2026-8 | …/uploads/2026/08/20260816_155013.jpg |
+| ekoprinttikurssi-2026-kansi.jpg | historia-ekoprinttikurssi-2026-kansi | …/uploads/2026/08/20260816_153122-scaled.jpg |
+| ihastuttava-iso-pappila-1.jpg | historia-ihastuttava-iso-pappila-1 | …/uploads/2026/10/Hannele-Iso-Pappila.jpg |
+| iloinen-syystervehdys-maijalle-1.jpg | historia-iloinen-syystervehdys-maijalle-1 | …/uploads/2026/10/maijan_maalaus.jpg |
+| iloinen-syystervehdys-maijalle-kansi.jpg | historia-iloinen-syystervehdys-maijalle-kansi | …/uploads/2026/10/IMG_2049-scaled.jpeg |
+| iso-pappila-kuuluu-meille-kaikille-1.jpg | historia-iso-pappila-kuuluu-meille-kaikille-1 | …/uploads/2024/11/pelastetaan_isopappila.jpg |
+| kaarina-karjalaisen-ajatuksia-1982-1995-1.jpg | historia-kaarina-karjalaisen-ajatuksia-1982-1995-1 | …/uploads/2026/10/kaarinak1.jpg |
+| kaarina-karjalaisen-ajatuksia-1982-1995-2.jpg | historia-kaarina-karjalaisen-ajatuksia-1982-1995-2 | …/uploads/2026/10/kaarinak2.jpg |
+| kaarina-karjalaisen-ajatuksia-1982-1995-3.jpg | historia-kaarina-karjalaisen-ajatuksia-1982-1995-3 | …/uploads/2026/10/suo.jpg |
+| katse-tulevaisuuteen-kansi.jpg | historia-katse-tulevaisuuteen-kansi | …/uploads/2026/10/IMG_2033-scaled.jpeg |
+| kuin-auringonkukka-varjosta-valoon-1.jpg | historia-kuin-auringonkukka-varjosta-valoon-1 | …/uploads/2026/10/pirjo_heikkinen1.jpg |
+| kuin-auringonkukka-varjosta-valoon-2.jpg | historia-kuin-auringonkukka-varjosta-valoon-2 | …/uploads/2026/10/pirjo_heikkinen2.jpg |
+| kuin-auringonkukka-varjosta-valoon-3.jpg | historia-kuin-auringonkukka-varjosta-valoon-3 | …/uploads/2026/10/pirjo_heikkinen3.jpg |
+| kuvataideseura-oven-avaajana-kansi.jpg | historia-kuvataideseura-oven-avaajana-kansi | …/uploads/2026/10/IMG_2042-scaled.jpeg |
+| lapsuusmuisto-taiteilijaperheesta-kansi.jpg | historia-lapsuusmuisto-taiteilijaperheesta-kansi | …/uploads/2026/10/IMG_2038-scaled.jpeg |
+| lasten-ja-nuorten-kuvataideopetus-1.jpg | historia-lasten-ja-nuorten-kuvataideopetus-1 | …/uploads/2026/10/Lansi-Savo-3_12_86_kuvataidekoulu1986-1.jpg |
+| lasten-ja-nuorten-kuvataideopetus-2.jpg | historia-lasten-ja-nuorten-kuvataideopetus-2 | …/uploads/2025/10/FeedLogotpmk_international_art_school_instagram-sivu006.jpg |
+| lasten-ja-nuorten-kuvataideopetus-kansi.jpg | historia-lasten-ja-nuorten-kuvataideopetus-kansi | …/uploads/2026/10/IMG_2055-scaled.jpeg |
+| marja-riitta-mustosen-muistoja-kansi.jpg | historia-marja-riitta-mustosen-muistoja-kansi | …/uploads/2026/10/IMG_2039-scaled.jpeg |
+| mirja-karjalaisen-muisto-1.jpg | historia-mirja-karjalaisen-muisto-1 | …/uploads/2026/10/mina_homo_sapiens.jpg |
+| mirja-karjalaisen-muisto-2.jpg | historia-mirja-karjalaisen-muisto-2 | …/uploads/2026/10/pohjolan_ruska.jpg |
+| muistoja-puheenjohtajakaudelta-kansi.jpg | historia-muistoja-puheenjohtajakaudelta-kansi | …/uploads/2026/10/IMG_2041-scaled.jpeg |
+| nayttelyyn-osallistuminen-on-tyota-ja-juhlaa-kansi.jpg | historia-nayttelyyn-osallistuminen-on-tyota-ja-juhlaa-kansi | …/uploads/2026/10/IMG_2040-scaled.jpeg |
+| nuorten-taiteilijoiden-triennaali-2.jpg | historia-nuorten-taiteilijoiden-triennaali-2 | …/uploads/2026/11/perinto_seminaari.jpg |
+| nuorten-taiteilijoiden-triennaali-3.jpg | historia-nuorten-taiteilijoiden-triennaali-3 | …/uploads/2026/11/perinto_avajaiset.jpg |
+| nuorten-taiteilijoiden-triennaali-4.jpg | historia-nuorten-taiteilijoiden-triennaali-4 | …/uploads/2026/11/Triennaali2023.jpg |
+| nuorten-taiteilijoiden-triennaali-kansi.jpg | historia-nuorten-taiteilijoiden-triennaali-kansi | …/uploads/2026/10/triennaali_slidet.jpg |
+| onnea-60-v-raija-vauhkonen-1.jpg | historia-onnea-60-v-raija-vauhkonen-1 | …/uploads/2026/10/topin_galleria1.jpg |
+| onnea-60-v-raija-vauhkonen-2.jpg | historia-onnea-60-v-raija-vauhkonen-2 | …/uploads/2026/10/topin_galleria2.jpg |
+| onnea-60-v-raija-vauhkonen-3.jpg | historia-onnea-60-v-raija-vauhkonen-3 | …/uploads/2026/10/topin_galleria3.jpg |
+| onnea-60-vuotta-hinni-kansi.jpg | historia-onnea-60-vuotta-hinni-kansi | …/uploads/2026/10/IMG_2044-scaled.jpeg |
+| paluu-maalaamisen-pariin-kansi.jpg | historia-paluu-maalaamisen-pariin-kansi | …/uploads/2026/10/IMG_2037-scaled.jpeg |
+| suuntavaisto-ei-kadonnut-lopullisesti-kansi.jpg | historia-suuntavaisto-ei-kadonnut-lopullisesti-kansi | …/uploads/2026/10/IMG_2043-scaled.jpeg |
+| taide-antaa-uusia-ystavia-kansi.jpg | historia-taide-antaa-uusia-ystavia-kansi | …/uploads/2026/10/IMG_2035-scaled.jpeg |
+| taide-elamyksia-faaborgissa-1.jpg | historia-taide-elamyksia-faaborgissa-1 | …/uploads/2026/10/Sinikka-Kaariainen-Sisko-Ojala-ja-Margaretha-Zidani-Faaborgissa.jpg |
+| taide-elamyksia-faaborgissa-2.jpg | historia-taide-elamyksia-faaborgissa-2 | …/uploads/2026/10/Faaborg-Jorgen-Hinke-signeeraa-taulujensa-kuvia-1.jpg |
+| taide-elamyksia-faaborgissa-3.jpg | historia-taide-elamyksia-faaborgissa-3 | …/uploads/2026/10/Faaborgin-nakoalatorni-jossa-maalasimme-1.jpg |
+| taideleiri-porsaskosken-myllylla-1995-1.jpg | historia-taideleiri-porsaskosken-myllylla-1995-1 | …/uploads/2026/10/Porsaskosken-mylly-Sisko-Ojala.jpg |
+| tapahtumia-2013-2016-kansi.jpg | historia-tapahtumia-2013-2016-kansi | …/uploads/2026/10/IMG_2046-scaled.jpeg |
+| topin-gallerian-talkoissa-kansi.jpg | historia-topin-gallerian-talkoissa-kansi | …/uploads/2026/10/IMG_2034-scaled.jpeg |
+| vierailu-heimo-karttusen-luona-kansi.jpg | historia-vierailu-heimo-karttusen-luona-kansi | …/uploads/2026/10/IMG_2048-scaled.jpeg |
+
+| Document | Served at | Source |
+|---|---|---|
+| – (served file is the original, byte-identical) | `public/files/pieksamaen-kuvataideseura-40-vuotta.pdf` | …/uploads/2026/09/Kuvataideseuta-40vuotta.pdf (40-year history by Mervi Riikonen, 2007; newspaper material republished with the permission of Savon Sanomat, Länsi-Savo and Pieksämäen Lehti, May 2026, as stated by the association) |
+| documents/seuran-saannot.txt | `public/files/pieksamaen-kuvataideseura-saannot.pdf` (`npm run rules:pdf`) | https://www.pieksamaenkuvataideseura.fi/seuran-saannot/ (text verbatim; layout only) |

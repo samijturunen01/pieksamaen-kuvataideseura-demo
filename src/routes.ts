@@ -6,6 +6,7 @@ import { site } from '../site.config'
 import { defineRoutes, type RouteDef } from './core/routing/routes'
 import { faqJsonLd } from './core/seo/jsonld'
 import { MEMBERSHIP_FAQ } from './data/faq'
+import { articleRouteId, HISTORY_ARTICLES, historyPath } from './data/history/articles'
 
 const heroPreload = {
   as: 'image' as const,
@@ -98,6 +99,34 @@ const routeList: RouteDef[] = [
       'Pieksämäen Kuvataideseura perustettiin joulukuussa 1966. Lue seuran tarina, juhlavuoden Yhdessä-teema, hallitus, jäsenten sivut ja tukijat.',
     nav: { label: 'Seura', order: 50 },
   },
+  {
+    id: 'history',
+    path: '/seura/historia',
+    title: 'Historia – 60 vuotta yhdessä',
+    description:
+      'Pieksämäen Kuvataideseuran verkkohistoriikki: jäsenten muistoja kuudelta vuosikymmeneltä, 40-vuotishistoriikki, Mervi Riikosen essee ja seuran säännöt.',
+    breadcrumbLabel: 'Historia',
+  },
+  ...HISTORY_ARTICLES.map(
+    (a): RouteDef => ({
+      id: articleRouteId(a.slug),
+      path: historyPath(a.slug),
+      title: a.author ? `${a.title} – ${a.author}` : a.title,
+      description: a.excerpt,
+      breadcrumbLabel: a.title,
+      jsonLd: ({ url }) => [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: a.title,
+          ...(a.author ? { author: { '@type': 'Person', name: a.author } } : {}),
+          publisher: { '@type': 'Organization', name: site.name },
+          inLanguage: 'fi',
+          url,
+        },
+      ],
+    }),
+  ),
   {
     id: 'contact',
     path: '/yhteystiedot',

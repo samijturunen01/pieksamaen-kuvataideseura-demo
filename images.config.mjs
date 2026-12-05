@@ -4,9 +4,26 @@
  * Every photo is the association's own: from pieksamaenkuvataideseura.fi or the association's
  * own Facebook page (docs/ASSET_PROVENANCE.md). No stock photos, no AI images.
  */
+import { readdirSync } from 'node:fs'
+
 const W = 'source-assets/original/website'
 const F = 'source-assets/original/facebook'
 const B = 'source-assets/original/brand'
+const H = 'source-assets/original/historia'
+
+/**
+ * The online history (src/data/history): every picture of the migrated articles, named
+ * historia-<file>. Covers ("-kansi") are mostly the association's watercolour textures shown as
+ * card and header bands, so they get wider steps; article pictures are shown at most ~760 px wide.
+ */
+const historyImages = Object.fromEntries(
+  readdirSync(H)
+    .filter((f) => /\.(jpe?g|png)$/i.test(f))
+    .map((f) => {
+      const base = f.replace(/\.\w+$/, '')
+      return [`historia-${base}`, { file: `${H}/${f}`, widths: base.endsWith('-kansi') ? [480, 960, 1600] : [480, 800, 1200] }]
+    }),
+)
 
 export default {
   outDir: 'public/images',
@@ -43,5 +60,7 @@ export default {
 
     // Brand textures made by the association for its anniversary pages
     'tekstuuri-2': { file: `${B}/oranssi-tekstuuri-2.jpg`, widths: [640, 1280, 1920] },
+
+    ...historyImages,
   },
 }

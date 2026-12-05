@@ -1,10 +1,12 @@
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, FileText } from 'lucide-react'
+import { Link } from 'react-router'
 import { PageHero } from '../components/PageHero'
 import { ColorBar, CtaLink, SectionHead } from '../components/ui'
 import { ExternalLink } from '../core/media/links'
 import { ResponsiveImage } from '../core/media/ResponsiveImage'
 import { asset } from '../core/runtime'
 import { BOARD, FACTS, MEMBER_LINKS, SUPPORTERS } from '../data/content'
+import { HISTORY_40_PDF, RULES_PDF } from '../data/history/documents'
 
 const MILESTONES = [
   { year: '1966', text: 'Pieksämäen Kuvataideseura perustetaan joulukuussa paikkakunnan taiteilijoiden ja taiteenharrastajien yhteiseksi yhdistykseksi.' },
@@ -70,6 +72,19 @@ export default function Society() {
               </li>
             ))}
           </ol>
+          <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3 font-display font-medium">
+            <Link to="/seura/historia" className="link inline-flex min-h-11 items-center gap-1">
+              Lue verkkohistoriikki <ArrowRight aria-hidden="true" className="size-4" />
+            </Link>
+            {[HISTORY_40_PDF, RULES_PDF].map((doc) => (
+              <span key={doc.file} className="inline-flex items-center gap-2">
+                <a href={asset(doc.file)} className="link inline-flex min-h-11 items-center gap-1.5">
+                  <FileText aria-hidden="true" className="size-4" /> {doc.title.split(' – ')[0]}
+                </a>
+                <span className="text-sm font-normal text-graphite">{doc.meta}</span>
+              </span>
+            ))}
+          </div>
         </div>
       </section>
 

@@ -44,7 +44,54 @@ All facts were checked on **4.12.2026**. Internal document (not customer-facing)
 6. **Kulkuri Markus** is named as a donor on the current site – confirm that the name may stay on the new site.
 7. **Postal address** Saarantie 10 is shown as a postal address only (not on the map) – confirm it is the association's address and not a private home that should be hidden.
 8. Whether supporting members get member prices for all courses (only the 2025 painting course is documented).
-9. **Content to migrate before the old site is taken down:** the online history blog (historiikkiblogi, members' memories), the 40-year history (PDF) and the association's rules (seuran säännöt). The demo does not link to the old site; ask which of these the association wants on the new site (e.g. a "Historia" page and the rules as a self-hosted PDF).
+9. **Online history, 40-year history and rules** were migrated to the new site on 5.12.2026 (see "Online history" below). Confirm that the writers agree to their texts and pictures moving to the new site, and send corrections if a text has changed on the old site after 5.12.2026.
+10. **Rules PDF:** the text is the one published on the old site ("1.1.2018 alkaen"). It contains small slips in the original (item 6 missing from §9, "antaman" in §16) that were kept as published – the official text is the one in the register of associations; confirm the PDF matches it.
+
+## Online history (migrated 5.12.2026)
+
+Source: the history blog page https://www.pieksamaenkuvataideseura.fi/historiikkiblogi/ (updated 18.11.2026), its 29 posts (category *jasenmuistot*, WordPress REST API) and Mervi Riikonen's essay page; the 40-year history page and PDF; the rules page. Data: `src/data/history/` (index `articles.ts`, bodies `bodies/<slug>.json`), pages `/seura/historia` and `/seura/historia/<slug>`. The order is the order of the history blog page.
+
+Editorial changes (nothing else was changed; texts are otherwise verbatim):
+
+- Links to the old site inside the texts were removed (link text kept); links to members' own sites (watercolornordic.com, kirstipekkinen.wordpress.com) kept.
+- Line breaks copied from PDFs (mid-sentence) joined; intentional line breaks (lists, signatures) kept.
+- One paragraph that appeared twice in a row in "Pieksämäen kuvataideseura lasten ja nuorten kuvataideopetuksen kehittäjänä" shown once.
+- Typing slips fixed: "kuvataidfeopettaja", "työväenopistoss a", missing spaces after two full stops.
+- Titles: the author's name, shown separately, dropped from the end of the title; "Marja- Riitta" → "Marja-Riitta"; all-caps title in sentence case; "1996 30-vuotisjuhlavuosi Poleenissa" → "30-vuotisjuhlavuosi Poleenissa 1996"; "Onnea … 60 vuotta! Toivoo: Hinni" → title + author Hinni Huttunen (from the signature); en dashes in year ranges.
+- Authors come from the signatures at the end of each text; two texts without a signature have no author.
+
+| Article (`/seura/historia/…`) | Source |
+|---|---|
+| kun-muistot-muuttuvat-yhteiseksi-perinnoksi | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/kun-muistot-muuttuvat-yhteiseksi-perinnoksi-miksi-kuvataideseuran-historian-digitointi-on-tarkeaa/ |
+| iloinen-syystervehdys-maijalle | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/iloinen-syystervehdys-maijalle/ |
+| lasten-ja-nuorten-kuvataideopetus | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/pieksamaen-kuvataideseura-lasten-ja-nuorten-kuvataideopetuksen-kehittajana/ |
+| marja-riitta-mustosen-muistoja | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/marja-riitta-mustosen-muistoja/ |
+| kaarina-karjalaisen-ajatuksia-1982-1995 | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/kaarina-karjalaisen-ajatuksia-pieksamaen-ajalta-kuvataideseuran-jasenena-ajalta-1982-1995/ |
+| 30-vuotisjuhlavuosi-1996 | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/1996-30-vuotisjuhlavuosi-poleenissa/ |
+| asematunnelin-maalaus | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/asematunnelin-maalaus/ |
+| nayttelyyn-osallistuminen-on-tyota-ja-juhlaa | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/nayttelyyn-osallistuminen-on-tyota-ja-juhlaa/ |
+| ihastuttava-iso-pappila | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/ihastuttava-iso-pappila/ |
+| iso-pappila-kuuluu-meille-kaikille | https://www.pieksamaenkuvataideseura.fi/uncategorized/iso-pappila-kuuluu-meille-kaikille-kuinka-pieksamaen-kuvataideseuraryhtyi-pelastamaan-kulttuuriperintoa/ |
+| ajatus-taiteilijaresidenssista | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/ajatus-taiteilijaresidenssista-syntyi-jo-vuosikymmeniasitten/ |
+| mirja-karjalaisen-muisto | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/mirja-karjalaisen-muisto/ |
+| kuin-auringonkukka-varjosta-valoon | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/kuin-auringonkukka-varjosta-valoon-on-kulkenut-minun-tieni-maalaamisessa/ |
+| vierailu-heimo-karttusen-luona | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/vierailu-heimo-karttusen-luona/ |
+| topin-gallerian-talkoissa | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/topin-gallerian-talkoissa/ |
+| onnea-60-v-raija-vauhkonen | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/onnea-60-v-pieksamaen-kuvataideseura/ |
+| nuorten-taiteilijoiden-triennaali | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/pieksamaelta-lahtoisin-olevien-nuorten-taiteilijoiden-triennaalin-synty-ja-toteutus/ |
+| onnea-60-vuotta-hinni | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/onnea-pieksamaen-kuvataideseura-60-vuotta-toivoo-hinni/ |
+| suuntavaisto-ei-kadonnut-lopullisesti | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/suuntavaisto-ei-kadonnut-lopullisesti/ |
+| lapsuusmuisto-taiteilijaperheesta | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/muutama-lapsuusmuisto-taiteilijaperheesta/ |
+| taide-elamyksia-faaborgissa | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/taide-elamyksia-faaborgissa/ |
+| taideleiri-porsaskosken-myllylla-1995 | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/taideleiri-porsaskosken-myllylla-kesalla-1995/ |
+| tapahtumia-2013-2016 | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/erilaisia-tapahtumia-2013-2016-heli-laitinen/ |
+| muistoja-puheenjohtajakaudelta | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/muistoja-puheenjohtajakaudelta/ |
+| kuvataideseura-oven-avaajana | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/pieksamaen-kuvataideseura-oven-avaajana/ |
+| ekoprinttikurssi-2026 | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/kasvien-varit-ja-muodot-siirtyivat-kankaalle-ekoprinttikurssilla-2/ |
+| paluu-maalaamisen-pariin | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/kuvataideseuran-jasenyys-paluu-maalaamisen-pariin/ |
+| taide-antaa-uusia-ystavia | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/taide-antaa-uusia-ystavia/ |
+| katse-tulevaisuuteen | https://www.pieksamaenkuvataideseura.fi/jasenmuistot/katse-tulevaisuuteen/ |
+| vuosinayttelyt-poleenissa-1990-2006 | https://www.pieksamaenkuvataideseura.fi/pieksamaen-kuvataideseuran-vuosinayttelyt-yhteisen-merkityksenannon-nayttamoina/ |
 
 ## Google reviews
 

@@ -86,3 +86,39 @@ test('no page links to or loads anything from the old website of the association
     expect(html, route.path).not.toContain('pieksamaenkuvataideseura.fi')
   }
 })
+
+test('history: the index lists every article and the documents are served by this site', async ({ page, request }) => {
+  await page.goto(url('/seura/historia'))
+  await expect(page.locator('h1')).toContainText('Historia')
+  const cards = page.locator('section[aria-labelledby="memories-title"] li a')
+  await expect(cards).toHaveCount(29)
+  for (const name of ['Avaa historiikki', 'Avaa säännöt']) {
+    const href = await page.getByRole('link', { name }).getAttribute('href')
+    expect(href).toMatch(/^\/.*\/files\/.+\.pdf$|^files\/.+\.pdf$/)
+    const res = await request.get(new URL(href!, page.url()).href)
+    expect(res.status(), href!).toBe(200)
+    expect(res.headers()['content-type']).toContain('application/pdf')
+  }
+})
+
+test('history: an article is complete in the prerendered HTML and works after hydration', async ({ page, request }) => {
+  const errors = trackErrors(page)
+  const html = await (await request.get(url('/seura/historia/asematunnelin-maalaus'))).text()
+  expect(html).toContain('Pieksämäen vanha asematunneli oli kosteanharmaa')
+  expect(html).not.toContain('<template id="B:')
+  await page.goto(url('/seura/historia/asematunnelin-maalaus'))
+  await ready(page)
+  await page.getByRole('link', { name: /Seuraava/ }).click()
+  await expect(page).toHaveURL(/nayttelyyn-osallistuminen-on-tyota-ja-juhlaa/)
+  await expect(page.getByText('Taideteoksen työstämisen luova prosessi')).toBeVisible()
+  await expect(page.locator('h1')).toHaveText('Näyttelyyn osallistuminen on työtä ja juhlaa')
+  expect(errors).toEqual([])
+})
+
+test('home: a member quote leads to the whole text on this site', async ({ page }) => {
+  await page.goto(url('/'))
+  await ready(page)
+  await page.getByRole('link', { name: 'Lue koko kirjoitus' }).first().click()
+  await expect(page).toHaveURL(/\/seura\/historia\/taide-antaa-uusia-ystavia/)
+  await expect(page.locator('h1')).toHaveText('Taide antaa uusia ystäviä')
+})

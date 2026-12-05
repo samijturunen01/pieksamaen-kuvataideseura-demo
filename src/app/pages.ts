@@ -8,6 +8,8 @@ import Artists from '../pages/Artists'
 import Contact from '../pages/Contact'
 import Courses from '../pages/Courses'
 import Exhibitions from '../pages/Exhibitions'
+import History from '../pages/History'
+import { historyArticlePages } from '../pages/HistoryArticle'
 import Home from '../pages/Home'
 import Membership from '../pages/Membership'
 import NotFound from '../pages/NotFound'
@@ -30,6 +32,8 @@ export const pages: Record<string, ComponentType> = {
   courses: Courses,
   membership: Membership,
   society: Society,
+  history: History,
+  ...historyArticlePages,
   contact: Contact,
   privacy: Privacy,
 }
