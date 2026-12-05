@@ -71,11 +71,13 @@ All photos and logos are the association's own (website / own Facebook page) –
 
 ## Testing status
 
-`npm run validate`: lint, typecheck, 134 unit tests, build, check-dist (0 errors, 0 warnings), check:secrets, 139 Playwright tests (desktop, mobile, production-preview) – all passing (2026-12-04).
+`npm run validate`: lint, typecheck, 134 unit tests, build, check-dist (0 errors, 0 warnings), check:secrets, 141 Playwright tests (desktop, mobile, production-preview) – all passing (2026-12-05).
 
 ## Deployment status
 
 Deployed 2026-12-04 via `deploy.yml` (DEPLOY_ENABLED=true on this repository only; Pages source GitHub Actions). CI and deploy runs green (139 tests in CI). Live check: all routes 200, unknown URL 404, noindex on every page, footer "Konseptidemo"; `LIVE_URL=https://samijturunen01.github.io npx playwright test --project=desktop` → 70 passed, 1 skipped.
+
+Redeployed 2026-12-05 (commit 379a8d2, links to the old website removed): CI and deploy green; all 12 live routes return 200 with zero references to pieksamaenkuvataideseura.fi; live site tests 9/9 passed.
 
 ## Next recommended action
 
