@@ -4,7 +4,7 @@ import { ColorBar, CtaLink, SectionHead } from '../components/ui'
 import { ExternalLink } from '../core/media/links'
 import { ResponsiveImage } from '../core/media/ResponsiveImage'
 import { asset } from '../core/runtime'
-import { BOARD, CONTACT, FACTS, MEMBER_LINKS, SUPPORTERS } from '../data/content'
+import { BOARD, FACTS, MEMBER_LINKS, SUPPORTERS } from '../data/content'
 
 const MILESTONES = [
   { year: '1966', text: 'Pieksämäen Kuvataideseura perustetaan joulukuussa paikkakunnan taiteilijoiden ja taiteenharrastajien yhteiseksi yhdistykseksi.' },
@@ -70,17 +70,6 @@ export default function Society() {
               </li>
             ))}
           </ol>
-          <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3 font-display font-medium">
-            <ExternalLink href={`${CONTACT.oldSite}/historiikkiblogi/`} className="link inline-flex min-h-11 items-center gap-1">
-              Lue verkkohistoriikkia <ArrowUpRight aria-hidden="true" className="size-4" />
-            </ExternalLink>
-            <ExternalLink href={`${CONTACT.oldSite}/pieksamaen-kuvataideseura-40-vuotta-historiikki/`} className="link inline-flex min-h-11 items-center gap-1">
-              40 vuotta -historiikki <ArrowUpRight aria-hidden="true" className="size-4" />
-            </ExternalLink>
-            <ExternalLink href={`${CONTACT.oldSite}/seuran-saannot/`} className="link inline-flex min-h-11 items-center gap-1">
-              Seuran säännöt <ArrowUpRight aria-hidden="true" className="size-4" />
-            </ExternalLink>
-          </div>
         </div>
       </section>
 

@@ -14,8 +14,6 @@ export const CONTACT = {
   iban: 'FI02 5340 0020 1784 46',
   facebook: 'https://www.facebook.com/pieksamaenkuvataideseura',
   instagram: 'https://www.instagram.com/pieksamaenkuvataideseura/',
-  /** The association's current WordPress site – history blog, rules and archive live there. */
-  oldSite: 'https://www.pieksamaenkuvataideseura.fi',
 } as const
 
 /** Galleria Veturitori bookings are handled by a named contact person. */
@@ -331,19 +329,20 @@ export const MEMBER_LINKS: readonly { name: string; title?: string; url: string;
   { name: 'Margaretha Zidani', url: 'https://www.instagram.com/marga_leetta_art/', label: 'Instagram' },
 ]
 
-/** Words of members, quoted verbatim from the association's 60th-anniversary history blog. */
+/**
+ * Words of members, quoted verbatim from the association's 60th-anniversary history blog
+ * (source URLs in docs/CONTENT_SOURCES.md). Not linked: the new site replaces the old one.
+ */
 export const MEMBER_VOICES = [
   {
     quote: 'Avajaisissa on aina paikalla taiteilijoita kertomassa teoksistaan. Se antaa katsomiseen uutta näkökulmaa.',
     name: 'Terttu Kivimäki',
     role: 'naarajärveläinen kuva- ja muun taiteen ystävä',
-    source: 'https://www.pieksamaenkuvataideseura.fi/jasenmuistot/taide-antaa-uusia-ystavia/',
   },
   {
     quote: 'Uutta puhtia tekemiseen hain ja sainkin seuran järjestämiltä kesäkursseilta, niillä oli laadukas opetus ja innostava ilmapiiri.',
     name: 'Raili Saloviin',
     role: 'taiteilijajäsen',
-    source: 'https://www.pieksamaenkuvataideseura.fi/jasenmuistot/kuvataideseuran-jasenyys-paluu-maalaamisen-pariin/',
   },
 ] as const
 

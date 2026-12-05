@@ -31,7 +31,7 @@ All facts were checked on **4.12.2026**. Internal document (not customer-facing)
 - **Courses/events (selection):** acrylic course Samuli Heimonen 27.–28.7.2024; painting course Samuli Heimonen 24.–27.7.2025 (180 € / members 120 €); summer trip Kuopio–Lapinlahti 10.7.2025 (50 € / 34 €); Pieksämäki International Art School for Young People Jan–May 2026 (Leader / Veej'jakaja, ELY, youth services; teachers Heinonen, Suurhasko, Silokunnas, Haatainen, Huttunen; ended May 2026); Schjerfbeck day 10.7.2026 Iso-Pappila; eco-print course 15.–16.8.2026 Ulla Lapiolahti (13 participants); member evenings 3.6. and 18.8.2026; online history launch 19.11.2026; autumn meeting 28.11.2026.
 - **Board 2026** (page updated 3.10.2025 – the autumn meeting 28.11.2026 elected the 2027 board, not yet published): Riitta Huttunen (chair), Tarja Kunttunen (vice), Arja Hirvonen (secretary/treasurer), Hannele Haatainen, Saku Santeri Heinonen, Henna Tarkiainen; deputies Merja Jauhijärvi, Lotta Salminen.
 - **Visual identity 2025** by Henna Tarkiainen; description of the logo quoted from the post "Pieksämäen kuvataideseura ry:n uusi ilme".
-- **Member voices** (verbatim, history blog): Terttu Kivimäki "Taide antaa uusia ystäviä"; Raili Saloviin "Kuvataideseuran jäsenyys, paluu maalaamisen pariin".
+- **Member voices** (verbatim, history blog): Terttu Kivimäki "Taide antaa uusia ystäviä" (https://www.pieksamaenkuvataideseura.fi/jasenmuistot/taide-antaa-uusia-ystavia/); Raili Saloviin "Kuvataideseuran jäsenyys, paluu maalaamisen pariin" (https://www.pieksamaenkuvataideseura.fi/jasenmuistot/kuvataideseuran-jasenyys-paluu-maalaamisen-pariin/). Shown without a link: the new site replaces the old one (Master Prompt, "No links to the company's existing website").
 - **Supporters:** SKR Etelä-Savon rahasto (Rantasalmen rahasto), Leader Veej'jakaja + Etelä-Savon ELY, city culture and youth services, Etelä-Savon kulttuurirahasto, K-Citymarket Pieksämäki, Kulkuri Markus (donation), Säästötalo Äijäpark & Sirkkis (discounts).
 
 ## Requires confirmation by the customer
@@ -44,6 +44,7 @@ All facts were checked on **4.12.2026**. Internal document (not customer-facing)
 6. **Kulkuri Markus** is named as a donor on the current site – confirm that the name may stay on the new site.
 7. **Postal address** Saarantie 10 is shown as a postal address only (not on the map) – confirm it is the association's address and not a private home that should be hidden.
 8. Whether supporting members get member prices for all courses (only the 2025 painting course is documented).
+9. **Content to migrate before the old site is taken down:** the online history blog (historiikkiblogi, members' memories), the 40-year history (PDF) and the association's rules (seuran säännöt). The demo does not link to the old site; ask which of these the association wants on the new site (e.g. a "Historia" page and the rules as a self-hosted PDF).
 
 ## Google reviews
 

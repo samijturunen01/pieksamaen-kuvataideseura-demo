@@ -5,7 +5,7 @@ import { GlyphA } from '../components/Glyph'
 import { MembershipOptions } from '../components/MembershipOptions'
 import { NowShowing } from '../components/NowShowing'
 import { ColorBar, CtaLink, SectionHead } from '../components/ui'
-import { EmailLink, ExternalLink, PhoneLink } from '../core/media/links'
+import { EmailLink, PhoneLink } from '../core/media/links'
 import { ResponsiveImage, type ImageName } from '../core/media/ResponsiveImage'
 import { endIntro, hasIntro } from '../core/intro'
 import { asset } from '../core/runtime'
@@ -227,10 +227,7 @@ function Voices() {
               </span>
               <blockquote className="pl-12 font-display text-[1.45rem] font-medium leading-snug md:text-[1.7rem]">{v.quote}</blockquote>
               <figcaption className="mt-5 pl-12 text-graphite">
-                <span className="font-display font-semibold text-ink">{v.name}</span>, {v.role}.{' '}
-                <ExternalLink href={v.source} className="link text-sm">
-                  Lue koko kirjoitus
-                </ExternalLink>
+                <span className="font-display font-semibold text-ink">{v.name}</span>, {v.role}.
               </figcaption>
             </figure>
           ))}

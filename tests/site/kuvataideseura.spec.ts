@@ -3,7 +3,7 @@
  * Checks the features this website adds on top of the generic starter suite.
  */
 import { expect, test } from '@playwright/test'
-import { ready, trackErrors, url } from '../starter/helpers'
+import { pages, ready, trackErrors, url } from '../starter/helpers'
 
 test('home: H1, primary CTA and the registration glyph are there from the first paint', async ({ page }) => {
   const errors = trackErrors(page)
@@ -76,4 +76,13 @@ test('artists page lists open slots from the published programme', async ({ page
   await page.goto(url('/taiteilijoille'))
   await ready(page)
   await expect(page.locator('section[aria-labelledby="open-title"]')).toContainText('2027')
+})
+
+test('no page links to or loads anything from the old website of the association', async ({ page }) => {
+  // The new site replaces pieksamaenkuvataideseura.fi, which will be taken down.
+  for (const route of pages) {
+    await page.goto(url(route.path))
+    const html = await page.content()
+    expect(html, route.path).not.toContain('pieksamaenkuvataideseura.fi')
+  }
 })

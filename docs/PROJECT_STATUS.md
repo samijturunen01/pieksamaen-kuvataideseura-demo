@@ -18,6 +18,7 @@ continue from this file alone._
 
 - User prompt: "Read `C:\VERKKOSIVUT\Prompt.md` and follow its instructions. Target website Pieksämäen Kuvataideseura ry. Build the Apollo package." (2026-12-04)
 - Speculative demo, footer-only "Konseptidemo", noindex, mock form.
+- "Do not link content to the previous website – if they take our website, they don't need their old site." (2026-12-05) – all links to pieksamaenkuvataideseura.fi removed.
 
 ## Conversion strategy
 
@@ -57,7 +58,7 @@ Phase 13–14 – deployment and handover.
 
 - Hero photo: eco-print course group (community + colour) rather than an empty gallery.
 - No Google reviews (single 1-star rating) – member quotes from the history blog instead, verbatim with links.
-- History blog, rules and the 40-year PDF stay on the association's current site (linked), not migrated.
+- No links to the association's current site (it will be replaced, 5.12.2026 user instruction, now in Master Prompt §2). History blog, rules and the 40-year PDF are not linked and not yet migrated – listed as item 9 in docs/CONTENT_SOURCES.md. Member quotes are shown without "Lue koko kirjoitus" links.
 - Studio address shown (Kuusitie 41, course venue); postal address Saarantie 10 shown as text only, never on the map.
 
 ## Known issues
